@@ -138,9 +138,9 @@ The backend uses MongoDB Atlas for persistent storage and Upstash for rate limit
 API requests are limited to 100 requests per 60 seconds. Local development uses Upstash Redis when configured, or an in-memory limiter otherwise. Production requires both Upstash variables; rate limiting is never disabled.
 ## Authors
 
-Made with 💙 by **Vishal patel**
+Made with 💙 by **Anushka Juneja**
 
-📧 Contact: [patelvishal14642@gmail.com](mailto:patelvishal14642@gmail.com)
+📧 Contact: [anushkajuneja18@gmail.com](mailto:anushkajuneja18@gmail.com)
 
 ---
 ✅ You can copy the full cleaned version above into your actual `README.md` file.  
